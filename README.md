@@ -41,6 +41,9 @@
 * 俱舍 七十五法 百门分别 https://yuqianyi1001.github.io/jushe （copy了一份存放在鄙人网站上，备用）
 * Attention, Not Self —— 说一切有部、唯识、上座部三系法（dharma）分类对照表，并比较三系的认知过程模型与计算现象学（全局工作空间理论、预测处理等）。个人探究，日文与英文，CC0。https://github.com/shimo4228/attention-not-self
 
+## 经论科判
+* 科判思维导图 —— 收录 309 份经论科判，以藏传佛教论典、讲记、仪轨为主，做成可逐层展开的思维导图；多数附原文对照，支持检索、繁简切换、分享到具体科目的链接、导出 XMind。免费，无需注册。https://kepan.pages.dev/
+
 ## 佛學概要
 * 佛學概要十四講表講錄，徐醒民講，http://www.minlun.org.tw/14pt/00.htm
 
